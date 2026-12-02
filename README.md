@@ -12,12 +12,12 @@ Open http://127.0.0.1:4173. There is no build step or package installation.
 
 ## Publish
 
-Intended organization: `astrahex` (availability and ownership must be verified).
-Recommended repository: `astrahex.github.io`, public, under that organization.
+Organization: [`Astrahex`](https://github.com/Astrahex), verified with administrator access on December 2, 2026.
+Repository: [`Astrahex/astrahex.github.io`](https://github.com/Astrahex/astrahex.github.io), public.
 
 In repository Settings → Pages choose **GitHub Actions**. Push to `main`; `.github/workflows/pages.yml` deploys only the public website files. The source PDF, internal materials, and verification screenshots are not included.
 
-The initial preview is the URL returned by GitHub Pages. The intended production URL is https://astrahex.com. Canonical URLs, social metadata and the sitemap already use the intended domain.
+The GitHub Pages address is https://astrahex.github.io/. The intended production URL is https://astrahex.com. Canonical URLs, social metadata and the sitemap already use the intended domain.
 
 ## Domain cutover: Namecheap
 
